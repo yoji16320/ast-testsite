@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>株式会社AST | 営業支援・インサイドセールス・新規開拓支援</title>
+  <meta name="description" content="株式会社ASTは、BtoB企業向けに新規開拓・インサイドセールス・営業戦略設計を支援する営業支援パートナーです。" />
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans JP", sans-serif;
+      color: #222;
+      line-height: 1.6;
+      background-color: #fafafa;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    /* ヘッダー */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: #ffffffcc;
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid #e5e5e5;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 16px;
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    .logo {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      margin: 0;
+      padding: 0;
+      font-size: 14px;
+    }
+
+    nav li a {
+      cursor: pointer;
+      padding: 4px 0;
+    }
+
+    .nav-cta {
+      padding: 8px 16px;
+      border-radius: 20px;
+      border: 1px solid #0f766e;
+      color: #0f766e;
+      font-weight: 600;
+    }
+
+    /* 共通セクション */
+    section {
+      padding: 64px 0;
+    }
+
+    section:nth-of-type(odd) {
+      background-color: #ffffff;
+    }
+
+    section:nth-of-type(even) {
+      background-color: #f5f5f5;
+    }
+
+    .section-title {
+      font-size: 26px;
+      margin-bottom: 24px;
+      text-align: center;
+    }
+
+    .section-lead {
+      text-align: center;
+      margin-bottom: 40px;
+      color: #555;
+    }
+
+    /* ヒーロー */
+    .hero {
+      padding: 96px 0 80px;
+      background: radial-gradient(circle at top left, #e0f7f5 0, #ffffff 55%);
+    }
+
+    .hero-inner {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .hero-text {
+      flex: 1 1 320px;
+    }
+
+    .hero-title {
+      font-size: 32px;
+      line-height: 1.4;
+      margin-bottom: 16px;
+    }
+
+    .hero-sub {
+      font-size: 16px;
+      color: #555;
+      margin-bottom: 24px;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      padding: 12px 24px;
+      border-radius: 999px;
+      background-color: #0f766e;
+      color: #fff;
+      font-size: 15px;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-secondary {
+      display: inline-block;
+      padding: 11px 23px;
+      border-radius: 999px;
+      background-color: #fff;
+      color: #0f766e;
+      border: 1px solid #0f766e;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .hero-note {
+      font-size: 12px;
+      color: #777;
+    }
+
+    .hero-visual {
+      flex: 1 1 260px;
+      min-height: 200px;
+      border-radius: 20px;
+      border: 1px solid #e0e0e0;
+      background: linear-gradient(135deg, #0f766e1a, #14b8a61a);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      text-align: center;
+      color: #3b3b3b;
+      font-size: 14px;
+    }
+
+    /* 実績セクション */
+    .metrics {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      justify-content: center;
+      margin-bottom: 32px;
+    }
+
+    .metric-card {
+      flex: 1 1 200px;
+      max-width: 260px;
+      background-color: #fff;
+      border-radius: 16px;
+      padding: 16px 20px;
+      border: 1px solid #e5e5e5;
+      text-align: center;
+    }
+
+    .metric-value {
+      font-size: 22px;
+      font-weight: 700;
+      color: #0f766e;
+      margin-bottom: 4px;
+    }
+
+    .metric-label {
+      font-size: 13px;
+      color: #555;
+    }
+
+    .logo-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+      font-size: 12px;
+      color: #888;
+    }
+
+    /* 課題セクション */
+    .problem-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .problem-item {
+      background-color: #fff;
+      border-radius: 12px;
+      padding: 16px 18px;
+      border: 1px solid #e5e5e5;
+      font-size: 14px;
+    }
+
+    .problem-tagline {
+      text-align: center;
+      font-size: 14px;
+      color: #555;
+    }
+
+    /* サービスセクション */
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .service-card {
+      background-color: #fff;
+      border-radius: 16px;
+      padding: 20px 22px;
+      border: 1px solid #e5e5e5;
+      font-size: 14px;
+    }
+
+    .service-title {
+      font-size: 18px;
+      margin-bottom: 8px;
+      color: #0f766e;
+    }
+
+    .service-sub {
+      font-size: 12px;
+      color: #777;
+      margin-bottom: 10px;
+    }
+
+    .service-card ul {
+      padding-left: 18px;
+      margin: 0 0 6px 0;
+    }
+
+    .service-card li {
+      margin-bottom: 4px;
+    }
+
+    .service-target {
+      font-size: 12px;
+      color: #555;
+      margin-top: 8px;
+    }
+
+    /* 強みセクション */
+    .strengths {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+    }
+
+    .strength-card {
+      background-color: #fff;
+      border-radius: 16px;
+      padding: 18px 20px;
+      border: 1px solid #e5e5e5;
+      font-size: 14px;
+    }
+
+    .strength-title {
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: #0f766e;
+    }
+
+    /* 事例セクション */
+    .case-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .case-card {
+      background-color: #fff;
+      border-radius: 16px;
+      padding: 20px 22px;
+      border: 1px solid #e5e5e5;
+      font-size: 14px;
+    }
+
+    .case-tag {
+      font-size: 12px;
+      color: #777;
+      margin-bottom: 4px;
+    }
+
+    .case-title {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    .case-heading {
+      font-size: 13px;
+      font-weight: 600;
+      margin-top: 8px;
+      margin-bottom: 4px;
+      color: #0f766e;
+    }
+
+    /* 料金セクション */
+    .plan-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .plan-card {
+      background-color: #fff;
+      border-radius: 16px;
+      padding: 20px 22px;
+      border: 1px solid #e5e5e5;
+      font-size: 14px;
+    }
+
+    .plan-name {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .plan-price {
+      font-size: 18px;
+      font-weight: 700;
+      color: #0f766e;
+      margin-bottom: 8px;
+    }
+
+    .plan-note {
+      font-size: 12px;
+      color: #777;
+      margin-top: 8px;
+    }
+
+    /* 流れセクション */
+    .flow-steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    .flow-step {
+      background-color: #fff;
+      border-radius: 12px;
+      padding: 16px 18px;
+      border: 1px solid #e5e5e5;
+      font-size: 14px;
+    }
+
+    .flow-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: #0f766e;
+      margin-bottom: 4px;
+    }
+
+    /* 会社概要 */
+    .company-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      background-color: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid #e5e5e5;
+    }
+
+    .company-table th,
+    .company-table td {
+      padding: 10px 14px;
+      border-bottom: 1px solid #eee;
+    }
+
+    .company-table th {
+      width: 28%;
+      background-color: #fafafa;
+      text-align: left;
+      white-space: nowrap;
+    }
+
+    /* お問い合わせ */
+    .contact-section {
+      text-align: center;
+    }
+
+    .contact-lead {
+      margin-bottom: 24px;
+      color: #555;
+    }
+
+    .contact-btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    /* フッター */
+    footer {
+      background-color: #111827;
+      color: #d1d5db;
+      padding: 24px 0 16px;
+      font-size: 12px;
+    }
+
+    .footer-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .footer-links a {
+      color: #9ca3af;
+    }
+
+    .footer-copy {
+      color: #6b7280;
+    }
+
+    /* スクロール用アンカー余白調整 */
+    .anchor-offset {
+      scroll-margin-top: 80px;
+    }
+
+    /* スマホレイアウト調整 */
+    @media (max-width: 768px) {
+      .hero {
+        padding-top: 88px;
+      }
+
+      .hero-title {
+        font-size: 26px;
+      }
+
+      nav ul {
+        display: none;
+      }
+
+      .section-title {
+        font-size: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="logo">AST</div>
+      <nav>
+        <ul>
+          <li><a href="#services">サービス</a></li>
+          <li><a href="#cases">導入事例</a></li>
+          <li><a href="#pricing">料金</a></li>
+          <li><a href="#company">会社概要</a></li>
+          <li><a href="#contact" class="nav-cta">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ヒーロー -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1 class="hero-title">
+            成果が出るまで並走する<br />
+            あなたの会社のもう一つの営業部
+          </h1>
+          <p class="hero-sub">
+            新規開拓の仕組み化から、インサイドセールス・アポイント獲得、商談同席まで<br />
+            株式会社ASTは、BtoB企業向けに再現性のある営業プロセスを設計し、現場で共に走る営業支援パートナーです
+          </p>
+          <div class="hero-cta">
+            <a href="#contact" class="btn-primary">無料相談を申し込む</a>
+            <a href="#contact" class="btn-secondary">サービス資料について問い合わせる</a>
+          </div>
+          <p class="hero-note">
+            インサイドセールス立ち上げ、新規事業のテストマーケティングなど、お困りごとはお気軽にご相談ください
+          </p>
+        </div>
+        <div class="hero-visual">
+          <div>
+            営業戦略の設計から<br />
+            架電スクリプト作成<br />
+            商談レビューまでをワンチームで支援<br /><br />
+            社内に営業の仕組みが残る状態をゴールに<br />
+            伴走いたします
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 実績・信頼 -->
+    <section>
+      <div class="container">
+        <h2 class="section-title">実績と対応業界</h2>
+        <p class="section-lead">
+          BtoB企業を中心に、インサイドセールス立ち上げや新規開拓プロジェクトを多数支援しています
+        </p>
+        <div class="metrics">
+          <div class="metric-card">
+            <div class="metric-value">50社+</div>
+            <div class="metric-label">累計支援社数</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">2.0〜2.5倍</div>
+            <div class="metric-label">平均商談数の増加目安</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">IT / SaaS</div>
+            <div class="metric-label">人材 / コンサル / 製造 など</div>
+          </div>
+        </div>
+        <div class="logo-row">
+          <span>支援例: ITベンダー</span>
+          <span>人材紹介会社</span>
+          <span>受託開発会社</span>
+          <span>コンサルティングファーム</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 課題セクション -->
+    <section>
+      <div class="container">
+        <h2 class="section-title">営業のこんなお悩みはありませんか</h2>
+        <div class="problem-list">
+          <div class="problem-item">
+            ・営業担当はいるが、アポイントがなかなか増えない<br />
+            ・追客が属人的で、抜け漏れが多い
+          </div>
+          <div class="problem-item">
+            ・インサイドセールスを立ち上げたいが、やり方が分からない<br />
+            ・KPI設計や管理の仕方が整理できていない
+          </div>
+          <div class="problem-item">
+            ・営業代行会社に任せたが、質や対応に不安があった<br />
+            ・自社にノウハウが蓄積されなかった
+          </div>
+          <div class="problem-item">
+            ・マーケティングで獲得したリードが活かしきれていない<br />
+            ・営業とマーケの連携がうまくいっていない
+          </div>
+        </div>
+        <p class="problem-tagline">
+          ASTは、机上のコンサルではなく、現場に入り込んで一緒に動きながら<br />
+          営業プロセスと数字の両面から課題解決を行います
+        </p>
+      </div>
+    </section>
+
+    <!-- サービス紹介 -->
+    <section id="services" class="anchor-offset">
+      <div class="container">
+        <h2 class="section-title">サービス</h2>
+        <p class="section-lead">
+          インサイドセールス運用から営業戦略設計、研修まで、御社の状況に合わせてカスタマイズ可能です
+        </p>
+        <div class="service-grid">
+          <div class="service-card">
+            <div class="service-title">インサイドセールス立ち上げ・運用支援</div>
+            <div class="service-sub">リード有効活用と新規開拓を両立する仕組みづくり</div>
+            <ul>
+              <li>ターゲットリスト設計（業種・規模・役職など）</li>
+              <li>トークスクリプト、メールテンプレート作成</li>
+              <li>架電、メール、オンライン商談設定</li>
+              <li>CRMやSFAとの連携設計、ステータス定義</li>
+              <li>KPI設計とモニタリング</li>
+            </ul>
+            <p class="service-target">マーケティングリードを商談につなげたい企業向け</p>
+          </div>
+          <div class="service-card">
+            <div class="service-title">アウトバウンド営業支援</div>
+            <div class="service-sub">新市場開拓や新サービスの立ち上げ検証に</div>
+            <ul>
+              <li>ターゲット選定と優先順位付け</li>
+              <li>電話、メール、SNSなどマルチチャネルアプローチ</li>
+              <li>アポイント獲得、商談設定</li>
+              <li>商談同席、ロールプレイによる支援（オプション）</li>
+            </ul>
+            <p class="service-target">短期間で商談数を増やし、仮説検証を進めたい企業向け</p>
+          </div>
+          <div class="service-card">
+            <div class="service-title">営業戦略・プロセス設計コンサルティング</div>
+            <div class="service-sub">属人営業から組織営業へ</div>
+            <ul>
+              <li>現状プロセスと数値の診断</li>
+              <li>リードから受注までのKPI設計</li>
+              <li>IS／FS／CSなど役割設計と組織デザイン</li>
+              <li>トークガイド、メールテンプレートの標準化</li>
+              <li>営業マネジメントの仕組みづくり</li>
+            </ul>
+            <p class="service-target">中長期的に営業組織を強化したい企業向け</p>
+          </div>
+          <div class="service-card">
+            <div class="service-title">営業研修・伴走型コーチング</div>
+            <div class="service-sub">現場で使えるスキルを身につけるための実践型</div>
+            <ul>
+              <li>ロールプレイ研修、トーク磨き込み</li>
+              <li>案件レビュー、提案内容フィードバック</li>
+              <li>マネージャー向け1on1、コーチング</li>
+              <li>新人・若手営業向けオンボーディングプログラム</li>
+            </ul>
+            <p class="service-target">個人とチームのスキル底上げを図りたい企業向け</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 強み -->
+    <section>
+      <div class="container">
+        <h2 class="section-title">ASTが選ばれる理由</h2>
+        <div class="strengths">
+          <div class="strength-card">
+            <div class="strength-title">現場に入り込む実務支援</div>
+            <p>
+              実際に架電や商談に入り、トークスクリプトやプロセスを現場レベルで改善していきます 机上のコンサルではなく、自ら手を動かすスタイルです
+            </p>
+          </div>
+          <div class="strength-card">
+            <div class="strength-title">数字に基づくPDCAとレポーティング</div>
+            <p>
+              架電数、接続率、アポ率、商談化率、受注率などを定期的にレポートし、なぜそうなったのか、次に何を変えるべきかを明示します
+            </p>
+          </div>
+          <div class="strength-card">
+            <div class="strength-title">短期成果と仕組み化の両立</div>
+            <p>
+              単にアポイント数を増やすだけでなく、御社内にノウハウが残る形を目指します ASTがいなくなっても伸び続ける営業組織をゴールとしています
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 導入事例 -->
+    <section id="cases" class="anchor-offset">
+      <div class="container">
+        <h2 class="section-title">導入事例</h2>
+        <div class="case-list">
+          <div class="case-card">
+            <div class="case-tag">SaaS企業 従業員約50名</div>
+            <div class="case-title">インサイドセールス立ち上げで商談数約2.5倍に</div>
+            <div class="case-heading">課題</div>
+            <p>
+              インバウンドリードはあるが、追客が属人的で商談数が頭打ちになっていた 営業担当が新規開拓と既存対応を兼務しており、リソース不足も課題
+            </p>
+            <div class="case-heading">ASTの支援</div>
+            <p>
+              インサイドセールスの役割定義、KPI設計、スクリプト作成から運用までを一括で支援 Salesforceと連携したステータス定義により、リード管理を標準化
+            </p>
+            <div class="case-heading">結果</div>
+            <p>
+              三か月で月間商談数が約2.5倍に増加 商談化率も改善し、マーケティング投資の回収効率が向上した
+            </p>
+          </div>
+          <div class="case-card">
+            <div class="case-tag">人材紹介会社 従業員約20名</div>
+            <div class="case-title">属人営業から組織営業への転換</div>
+            <div class="case-heading">課題</div>
+            <p>
+              新規開拓が経営陣のネットワークに依存しており、営業担当ごとのスタイルもバラバラで再現性が低かった
+            </p>
+            <div class="case-heading">ASTの支援</div>
+            <p>
+              ターゲットセグメントの整理と優先順位付け、標準トークスクリプト作成、定例の案件レビュー会を設計 若手営業が動きやすい型を整備
+            </p>
+            <div class="case-heading">結果</div>
+            <p>
+              半年で新規顧客数が約1.8倍に増加 新人営業の立ち上がりが早まり、経営陣の負荷も軽減された
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 料金 -->
+    <section id="pricing" class="anchor-offset">
+      <div class="container">
+        <h2 class="section-title">料金プランの目安</h2>
+        <p class="section-lead">
+          業種やターゲット、アプローチボリュームによって変動します 初回無料相談で概算をお伝えします
+        </p>
+        <div class="plan-grid">
+          <div class="plan-card">
+            <div class="plan-name">ライトプラン</div>
+            <div class="plan-price">月額 30万円〜</div>
+            <ul>
+              <li>月一回の定例ミーティング</li>
+              <li>現状診断とKPI設計</li>
+              <li>スクリプト、メールテンプレート作成</li>
+              <li>月次レポート</li>
+            </ul>
+            <p class="plan-note">まずは小さく試してみたい企業向けのプランです</p>
+          </div>
+          <div class="plan-card">
+            <div class="plan-name">スタンダードプラン</div>
+            <div class="plan-price">月額 60万円〜</div>
+            <ul>
+              <li>インサイドセールス実働（架電、メール）</li>
+              <li>週次ミーティング</li>
+              <li>詳細レポートと改善提案</li>
+              <li>スクリプトの継続的ブラッシュアップ</li>
+            </ul>
+            <p class="plan-note">本格的に商談数を増やし、仕組み化を進めたい企業向けです</p>
+          </div>
+          <div class="plan-card">
+            <div class="plan-name">カスタムプラン</div>
+            <div class="plan-price">内容に応じてお見積り</div>
+            <ul>
+              <li>商談同席、研修、マネジメント支援などを組み合わせ</li>
+              <li>複数商材、複数ターゲットへの同時アプローチ</li>
+              <li>新規事業の市場検証プロジェクト など</li>
+            </ul>
+            <p class="plan-note">詳細はヒアリング後にご提案いたします</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ご利用の流れ -->
+    <section>
+      <div class="container">
+        <h2 class="section-title">ご利用の流れ</h2>
+        <div class="flow-steps">
+          <div class="flow-step">
+            <div class="flow-label">STEP 1</div>
+            <div>お問い合わせ</div>
+            <p>
+              フォームまたはメールにてご連絡ください 二営業日以内に担当者よりご返信いたします
+            </p>
+          </div>
+          <div class="flow-step">
+            <div class="flow-label">STEP 2</div>
+            <div>現状ヒアリング</div>
+            <p>
+              オンラインミーティングにて、売上目標、営業体制、現状の数値などをお伺いします
+            </p>
+          </div>
+          <div class="flow-step">
+            <div class="flow-label">STEP 3</div>
+            <div>ご提案・お見積り</div>
+            <p>
+              最適な支援内容とKPI設計案、概算費用を提示いたします
+            </p>
+          </div>
+          <div class="flow-step">
+            <div class="flow-label">STEP 4</div>
+            <div>ご契約・キックオフ</div>
+            <p>
+              契約締結後、キックオフミーティングでスケジュールや役割分担を明確にします
+            </p>
+          </div>
+          <div class="flow-step">
+            <div class="flow-label">STEP 5</div>
+            <div>運用開始・レポーティング</div>
+            <p>
+              営業活動を開始し、定例ミーティングで結果と改善案を共有しながらプロジェクトを進めます
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 会社概要 -->
+    <section id="company" class="anchor-offset">
+      <div class="container">
+        <h2 class="section-title">会社概要</h2>
+        <table class="company-table">
+          <tr>
+            <th>会社名</th>
+            <td>株式会社AST</td>
+          </tr>
+          <tr>
+            <th>所在地</th>
+            <td>〒000-0000 東京都〇〇区〇〇〇〇</td>
+          </tr>
+          <tr>
+            <th>代表者</th>
+            <td>代表取締役 山田 太郎</td>
+          </tr>
+          <tr>
+            <th>設立</th>
+            <td>20XX年X月</td>
+          </tr>
+          <tr>
+            <th>事業内容</th>
+            <td>
+              BtoB企業向け営業支援事業<br />
+              インサイドセールス立ち上げ・運用支援<br />
+              営業戦略・プロセス設計コンサルティング<br />
+              営業研修・コーチング
+            </td>
+          </tr>
+          <tr>
+            <th>メール</th>
+            <td>info@ast.co.jp</td>
+          </tr>
+        </table>
+      </div>
+    </section>
+
+    <!-- お問い合わせ -->
+    <section id="contact" class="anchor-offset">
+      <div class="container contact-section">
+        <h2 class="section-title">お問い合わせ</h2>
+        <p class="contact-lead">
+          営業に関するお悩みや、サービス内容についてのご質問など、お気軽にお問い合わせください
+        </p>
+        <div class="contact-btn-group">
+          <a href="mailto:info@ast.co.jp" class="btn-primary">メールで問い合わせる</a>
+          <a href="#contact" class="btn-secondary">オンライン相談の日程を調整したい</a>
+        </div>
+        <p style="margin-top: 16px; font-size: 12px; color: #777;">
+          フォーム設置をご希望の場合は、このエリアにお問い合わせフォームを配置してください
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="#company">会社概要</a>
+        <a href="#">プライバシーポリシー</a>
+        <a href="#contact">お問い合わせ</a>
+      </div>
+      <div class="footer-copy">
+        © 株式会社AST All Rights Reserved
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
